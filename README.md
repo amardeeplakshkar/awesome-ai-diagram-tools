@@ -1,6 +1,6 @@
 # 📐 Awesome AI Diagram Tools
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md) [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey.svg)](LICENSE) ![Entries](https://img.shields.io/badge/Entries-23-blue.svg)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md) [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey.svg)](LICENSE) ![Entries](https://img.shields.io/badge/Entries-24-blue.svg)
 
 A curated list of AI diagram tools for architecture diagrams, flowcharts, ER diagrams, sequence diagrams and diagram as code workflows.
 
@@ -52,6 +52,7 @@ AI coding agents can now draw useful diagrams from prompts, code, schemas and do
 | [PlantUML](https://github.com/plantuml/plantuml) | Text-based UML and architecture diagrams with many diagram types. |
 | [Graphviz](https://graphviz.org/) | Graph layout engine for DOT diagrams and generated graph images. |
 | [Kroki](https://github.com/yuzutech/kroki) | One API that renders many diagram languages to SVG, PNG or PDF. |
+| [Blueprint Chart](https://blueprintchart.com/) | Open plain-text chart format an AI can write and any browser can render, with an MCP server |
 
 ## Canvas and AI Diagram Apps
 
