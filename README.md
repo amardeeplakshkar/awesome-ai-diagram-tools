@@ -1,6 +1,6 @@
 # 📐 Awesome AI Diagram Tools
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md) [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey.svg)](LICENSE) ![Entries](https://img.shields.io/badge/Entries-26-blue.svg)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md) [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey.svg)](LICENSE) ![Entries](https://img.shields.io/badge/Entries-28-blue.svg)
 
 A curated list of AI diagram tools for architecture diagrams, flowcharts, ER diagrams, sequence diagrams and diagram as code workflows.
 
@@ -25,12 +25,14 @@ AI coding agents can now draw useful diagrams from prompts, code, schemas and do
 | [Diagram Design](https://github.com/cathrynlavery/diagram-design) | Agent skill for branded HTML and SVG diagrams in many editorial styles. |
 | [drawio-skill](https://github.com/Agents365-ai/drawio-skill) | Turns prompts, code, Terraform, SQL and OpenAPI into editable draw.io diagrams. |
 | [Next AI Draw.io](https://github.com/DayuanJiang/next-ai-draw-io) | Chat with AI to create and edit draw.io diagrams on a real canvas. |
+| [draw.io MCP Server](https://github.com/jgraph/drawio-mcp) | Official draw.io MCP server and coding agent plugins that create editable draw.io diagrams from prompts, Mermaid, PlantUML, CSV or XML. |
 | [SVG Diagram](https://github.com/bybit-exchange/svg-diagram) | Agent skill and linter for consistent hand-placed SVG diagrams. |
 | [QGraphFlow](https://github.com/supermax92/qgraphflow) | Builds evidence-backed interactive software diagrams from code, schemas and requirements. |
 | [OpenFlowKit](https://app.openflowkit.com) | Free MIT local-first diagram canvas where coding agents draw and edit architecture diagrams live over MCP. |
 | [open-diagram](https://github.com/lukendeasy/open-diagram) | MIT Python library and MCP server that builds dense architecture diagrams as SVG and PNG with layout checks for coding agents. |
 | [Plotix](https://plotix.io) | Architecture diagrams drawn by your coding agent over MCP from your GitHub repo, kept in sync and reviewed by link. |
 | [Drawman](https://github.com/zamalali/drawman) | MCP server that turns prompts and repositories into editable draw.io architecture, sequence and ER diagrams. |
+| [stack-diagram](https://github.com/caru-ini/stack-diagram) | Agent skill that turns a one-sentence stack description into an architecture diagram with official logos, as self-contained HTML, PNG or React. |
 
 ## Code and Schema Diagrams
 
