@@ -1,6 +1,6 @@
 # 📐 Awesome AI Diagram Tools
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md) [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey.svg)](LICENSE) ![Entries](https://img.shields.io/badge/Entries-28-blue.svg)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md) [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey.svg)](LICENSE) ![Entries](https://img.shields.io/badge/Entries-29-blue.svg)
 
 A curated list of AI diagram tools for architecture diagrams, flowcharts, ER diagrams, sequence diagrams and diagram as code workflows.
 
@@ -33,6 +33,7 @@ AI coding agents can now draw useful diagrams from prompts, code, schemas and do
 | [Plotix](https://plotix.io) | Architecture diagrams drawn by your coding agent over MCP from your GitHub repo, kept in sync and reviewed by link. |
 | [Drawman](https://github.com/zamalali/drawman) | MCP server that turns prompts and repositories into editable draw.io architecture, sequence and ER diagrams. |
 | [stack-diagram](https://github.com/caru-ini/stack-diagram) | Agent skill that turns a one-sentence stack description into an architecture diagram with official logos, as self-contained HTML, PNG or React. |
+| [iso-topology](https://github.com/NexusFox88/iso-topology) | Open-source tool for coding agents to create and edit 2.5D isometric architecture diagrams through a local CLI, MCP server and Studio editor. |
 
 ## Code and Schema Diagrams
 
