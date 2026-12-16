@@ -1,6 +1,6 @@
 # 📐 Awesome AI Diagram Tools
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md) [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey.svg)](LICENSE) ![Entries](https://img.shields.io/badge/Entries-29-blue.svg)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md) [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey.svg)](LICENSE) ![Entries](https://img.shields.io/badge/Entries-30-blue.svg)
 
 A curated list of AI diagram tools for architecture diagrams, flowcharts, ER diagrams, sequence diagrams and diagram as code workflows.
 
@@ -67,6 +67,7 @@ AI coding agents can now draw useful diagrams from prompts, code, schemas and do
 | [tldraw](https://github.com/tldraw/tldraw) | Infinite canvas SDK for building diagram and whiteboard apps. |
 | [Eraser](https://www.eraser.io/product/ai-diagrams) | AI diagram generator for architecture, flowcharts, ERDs and sequence diagrams. |
 | [Napkin AI](https://www.napkin.ai/) | Turns text into editable diagrams, flowcharts, mind maps and infographics. |
+| [Mermaid Code](https://github.com/m8524769/mermaid-code) | Free desktop Mermaid diagram editor with a built-in AI agent panel and MCP server, so Claude Code, Codex or Cursor can create and edit diagrams from your code. |
 
 ## Contributing
 
