@@ -38,6 +38,7 @@ AI coding agents can now draw useful diagrams from prompts, code, schemas and do
 ## Code and Schema Diagrams
 
 
+
 | Tool | What it does |
 | --- | --- |
 | [vibeX](https://github.com/Raja0sama/vibex) | Generates ERD, C4, API and lifecycle diagrams from Prisma, OpenAPI, GraphQL or source code. |
