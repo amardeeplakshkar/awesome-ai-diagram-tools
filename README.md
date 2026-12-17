@@ -21,7 +21,7 @@ AI coding agents can now draw useful diagrams from prompts, code, schemas and do
 
 | Tool | What it does |
 | --- | --- |
-| [Archify](https://github.com/tt-aii/archify) | Turns an idea, plan or codebase into an interactive diagram or one-page answer for coding agents. |
+| [Archify](https://github.com/tt-a1i/archify) | Turns an idea, plan or codebase into an interactive diagram or one-page answer for coding agents. |
 | [Diagram Design](https://github.com/cathrynlavery/diagram-design) | Agent skill for branded HTML and SVG diagrams in many editorial styles. |
 | [drawio-skill](https://github.com/Agents365-ai/drawio-skill) | Turns prompts, code, Terraform, SQL and OpenAPI into editable draw.io diagrams. |
 | [Next AI Draw.io](https://github.com/DayuanJiang/next-ai-draw-io) | Chat with AI to create and edit draw.io diagrams on a real canvas. |
@@ -36,6 +36,7 @@ AI coding agents can now draw useful diagrams from prompts, code, schemas and do
 | [iso-topology](https://github.com/NexusFox88/iso-topology) | Open-source tool for coding agents to create and edit 2.5D isometric architecture diagrams through a local CLI, MCP server and Studio editor. |
 
 ## Code and Schema Diagrams
+
 
 | Tool | What it does |
 | --- | --- |
