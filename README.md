@@ -1,6 +1,6 @@
 # 📐 Awesome AI Diagram Tools
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md) [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey.svg)](LICENSE) ![Entries](https://img.shields.io/badge/Entries-30-blue.svg)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md) [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey.svg)](LICENSE) ![Entries](https://img.shields.io/badge/Entries-31-blue.svg)
 
 A curated list of AI diagram tools for architecture diagrams, flowcharts, ER diagrams, sequence diagrams and diagram as code workflows.
 
@@ -21,7 +21,7 @@ AI coding agents can now draw useful diagrams from prompts, code, schemas and do
 
 | Tool | What it does |
 | --- | --- |
-| [Archify](https://github.com/tt-a1i/archify) | Turns an idea, plan or codebase into an interactive diagram or one-page answer for coding agents. |
+| [Archify](https://github.com/tt-aii/archify) | Turns an idea, plan or codebase into an interactive diagram or one-page answer for coding agents. |
 | [Diagram Design](https://github.com/cathrynlavery/diagram-design) | Agent skill for branded HTML and SVG diagrams in many editorial styles. |
 | [drawio-skill](https://github.com/Agents365-ai/drawio-skill) | Turns prompts, code, Terraform, SQL and OpenAPI into editable draw.io diagrams. |
 | [Next AI Draw.io](https://github.com/DayuanJiang/next-ai-draw-io) | Chat with AI to create and edit draw.io diagrams on a real canvas. |
@@ -36,8 +36,6 @@ AI coding agents can now draw useful diagrams from prompts, code, schemas and do
 | [iso-topology](https://github.com/NexusFox88/iso-topology) | Open-source tool for coding agents to create and edit 2.5D isometric architecture diagrams through a local CLI, MCP server and Studio editor. |
 
 ## Code and Schema Diagrams
-
-
 
 | Tool | What it does |
 | --- | --- |
@@ -68,6 +66,7 @@ AI coding agents can now draw useful diagrams from prompts, code, schemas and do
 | [Eraser](https://www.eraser.io/product/ai-diagrams) | AI diagram generator for architecture, flowcharts, ERDs and sequence diagrams. |
 | [Napkin AI](https://www.napkin.ai/) | Turns text into editable diagrams, flowcharts, mind maps and infographics. |
 | [Mermaid Code](https://github.com/m8524769/mermaid-code) | Free desktop Mermaid diagram editor with a built-in AI agent panel and MCP server, so Claude Code, Codex or Cursor can create and edit diagrams from your code. |
+| [DiaCraft](https://github.com/intergrado/diacraft) | Free open-source diagram editor for flowcharts and architecture diagrams with a CLI and MCP server for AI agents. |
 
 ## Contributing
 
