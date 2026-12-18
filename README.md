@@ -1,19 +1,20 @@
 # 📐 Awesome AI Diagram Tools
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md) [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey.svg)](LICENSE) ![Entries](https://img.shields.io/badge/Entries-31-blue.svg)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/amardeeplakshkar/awesome-ai-diagram-tools/pulls) [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey.svg)](https://github.com/amardeeplakshkar/awesome-ai-diagram-tools/blob/main/LICENSE) [![Entries](https://img.shields.io/badge/Entries-31-blue.svg)](https://github.com/amardeeplakshkar/awesome-ai-diagram-tools)
 
-A curated list of AI diagram tools for architecture diagrams, flowcharts, ER diagrams, sequence diagrams and diagram as code workflows.
+A curated list of 31 AI diagram tools for developers and AI coding agents - AI diagram generators, architecture diagram tools, diagram as code and agent skills for Claude Code, Codex and Cursor. Every entry is verified before listing.
 
 ## Why This List
 
-AI coding agents can now draw useful diagrams from prompts, code, schemas and docs. This list collects simple AI diagram tools, agent skills, diagram as code tools and canvas apps that help developers explain systems faster. Each entry is one line: name, what it does, and link.
+AI coding agents can now draw useful diagrams from prompts, code, schemas and docs. This list keeps it simple: 31 AI diagram tools, covering agent diagram skills, code and schema diagrams, diagram as code, and canvas and AI diagram apps that help developers explain systems faster. Diagram as code tools and general diagram apps with no AI or agent use do not fit this list. Each entry is one line: name, what it does, and link. Every entry is verified before listing.
 
 ## Contents
 
-- [Agent Diagram Skills](#agent-diagram-skills)
-- [Code and Schema Diagrams](#code-and-schema-diagrams)
-- [Diagram as Code](#diagram-as-code)
-- [Canvas and AI Diagram Apps](#canvas-and-ai-diagram-apps)
+- [Agent Diagram Skills (13)](#agent-diagram-skills)
+- [Code and Schema Diagrams (6)](#code-and-schema-diagrams)
+- [Diagram as Code (6)](#diagram-as-code)
+- [Canvas and AI Diagram Apps (6)](#canvas-and-ai-diagram-apps)
+- [Related Lists](#related-lists)
 - [Contributing](#contributing)
 - [License](#license)
 
@@ -36,8 +37,6 @@ AI coding agents can now draw useful diagrams from prompts, code, schemas and do
 | [iso-topology](https://github.com/NexusFox88/iso-topology) | Open-source tool for coding agents to create and edit 2.5D isometric architecture diagrams through a local CLI, MCP server and Studio editor. |
 
 ## Code and Schema Diagrams
-
-
 
 | Tool | What it does |
 | --- | --- |
@@ -69,6 +68,19 @@ AI coding agents can now draw useful diagrams from prompts, code, schemas and do
 | [Napkin AI](https://www.napkin.ai/) | Turns text into editable diagrams, flowcharts, mind maps and infographics. |
 | [Mermaid Code](https://github.com/m8524769/mermaid-code) | Free desktop Mermaid diagram editor with a built-in AI agent panel and MCP server, so Claude Code, Codex or Cursor can create and edit diagrams from your code. |
 | [DiaCraft](https://github.com/intergrado/diacraft) | Free open-source diagram editor for flowcharts and architecture diagrams with a CLI and MCP server for AI agents. |
+
+## Related Lists
+
+- [Awesome AI Agents](https://github.com/amardeeplakshkar/awesome-ai-agents) - AI coding agents that plan, build, test and ship code
+- [Awesome Claude Code Agent Skills](https://github.com/amardeeplakshkar/awesome-claude-code-agent-skills) - agent skills for Claude Code, Codex and Cursor
+- [Awesome Cursor Coding Plugins](https://github.com/amardeeplakshkar/awesome-cursor-coding-plugins) - Cursor plugins for AI coding agents
+- [Awesome Free Dev Tools](https://github.com/amardeeplakshkar/awesome-free-dev-tools) - free developer tools with no credit card required
+- [Awesome Free AI Tools](https://github.com/amardeeplakshkar/awesome-free-ai-tools) - free AI tools that are not chatbots
+- [Awesome AI Image Editing Tools](https://github.com/amardeeplakshkar/awesome-ai-image-editing-tools) - AI image editing models, editors and cleanup tools
+- [Awesome Coding Agent Video Tools](https://github.com/amardeeplakshkar/awesome-coding-agent-video-tools) - tools that let coding agents make and edit videos
+- [Awesome Generative UI for Agents](https://github.com/amardeeplakshkar/awesome-generative-ui-for-agents) - tools that let agents stream live interfaces
+- [Awesome AI Agent 3D Tools](https://github.com/amardeeplakshkar/awesome-ai-agent-3d-tools) - text-to-3D, CAD and MCP tools for AI agents
+- [Awesome Free Design Resources](https://github.com/amardeeplakshkar/awesome-free-design-resources) - free photos, icons, fonts and illustrations
 
 ## Contributing
 
