@@ -1,19 +1,19 @@
 # 📐 Awesome AI Diagram Tools
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/amardeeplakshkar/awesome-ai-diagram-tools/pulls) [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey.svg)](https://github.com/amardeeplakshkar/awesome-ai-diagram-tools/blob/main/LICENSE) [![Entries](https://img.shields.io/badge/Entries-38-blue.svg)](https://github.com/amardeeplakshkar/awesome-ai-diagram-tools)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/amardeeplakshkar/awesome-ai-diagram-tools/pulls) [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey.svg)](https://github.com/amardeeplakshkar/awesome-ai-diagram-tools/blob/main/LICENSE) [![Entries](https://img.shields.io/badge/Entries-39-blue.svg)](https://github.com/amardeeplakshkar/awesome-ai-diagram-tools)
 
-A curated list of 38 AI diagram tools for developers and AI coding agents - AI diagram generators, architecture diagram tools, diagram as code and agent skills for Claude Code, Codex and Cursor. Every entry is verified before listing.
+A curated list of 39 AI diagram tools for developers and AI coding agents - AI diagram generators, architecture diagram tools, diagram as code and agent skills for Claude Code, Codex and Cursor. Every entry is verified before listing.
 
 ## Why This List
 
-AI coding agents can now draw useful diagrams from prompts, code, schemas and docs. This list keeps it simple: 38 AI diagram tools, covering agent diagram skills, code and schema diagrams, diagram as code, and canvas and AI diagram apps that help developers explain systems faster. Diagram as code tools and general diagram apps with no AI or agent use do not fit this list. Each entry is one line: name, what it does, and link. Every entry is verified before listing.
+AI coding agents can now draw useful diagrams from prompts, code, schemas and docs. This list keeps it simple: 39 AI diagram tools, covering agent diagram skills, code and schema diagrams, diagram as code, and canvas and AI diagram apps that help developers explain systems faster. Diagram as code tools and general diagram apps with no AI or agent use do not fit this list. Each entry is one line: name, what it does, and link. Every entry is verified before listing.
 
 ## Contents
 
 - [Agent Diagram Skills (16)](#agent-diagram-skills)
 - [Code and Schema Diagrams (6)](#code-and-schema-diagrams)
 - [Diagram as Code (6)](#diagram-as-code)
-- [Canvas and AI Diagram Apps (10)](#canvas-and-ai-diagram-apps)
+- [Canvas and AI Diagram Apps (11)](#canvas-and-ai-diagram-apps)
 - [Related Lists](#related-lists)
 - [Contributing](#contributing)
 - [License](#license)
@@ -75,6 +75,7 @@ AI coding agents can now draw useful diagrams from prompts, code, schemas and do
 | [SciDraw AI](https://sci-draw.com) | AI scientific figure generator that turns text, sketches or data into editable diagrams and charts, with 10 free credits on signup and 5 free credits each day. |
 | [Diagramon](https://github.com/westsource/diagramon) | Free open-source local-first editor for Mermaid, DOT, D2, drawio, Excalidraw and PlantUML with an AI assistant that edits the source, bring your own key. |
 | [UML Studio](https://umlstudio.tahmid.space) | Free open-source diagram studio for PlantUML, Mermaid, D2, Graphviz and BPMN with AI that turns text, photos or SQL schemas into editable diagrams, plus a free MCP server for ChatGPT, Claude, Cursor and VS Code. |
+| [Pencil](https://github.com/evolus/pencil) | Free open-source desktop app for wireframes, mockups and diagrams with a built-in MCP server so AI assistants can design on the canvas from a prompt, no account needed. |
 
 ## Related Lists
 
