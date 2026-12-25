@@ -35,7 +35,7 @@ AI coding agents can now draw useful diagrams from prompts, code, schemas and do
 | [Drawman](https://github.com/zamalali/drawman) | MCP server that turns prompts and repositories into editable draw.io architecture, sequence and ER diagrams. |
 | [stack-diagram](https://github.com/caru-ini/stack-diagram) | Agent skill that turns a one-sentence stack description into an architecture diagram with official logos, as self-contained HTML, PNG or React. |
 | [iso-topology](https://github.com/NexusFox88/iso-topology) | Open-source tool for coding agents to create and edit 2.5D isometric architecture diagrams through a local CLI, MCP server and Studio editor. |
-| [PaperDraw](https://github.com/xzx34/PaperDraw) | Agent harness that lets Claude Code and Codex draw and refine LaTeX paper figures and tables, with parallel drafts and human selection. 
+| [PaperDraw](https://github.com/xzx34/PaperDraw) | Agent harness that lets Claude Code and Codex draw and refine LaTeX paper figures and tables, with parallel drafts and human selection. |
 | [svgdiagram](https://github.com/tonyzedginidze/svgdiagram) | Local JSON-to-SVG diagram templates for agents with a CLI, stdio MCP server and agent skill, no API key or account needed. |
 | [Whimsical Architecture Diagram](https://whimsical.com/skills/architecture-diagram) | Free MIT skill that draws your system architecture from Terraform, CloudFormation or Kubernetes files onto an editable Whimsical board |
 
@@ -59,7 +59,7 @@ AI coding agents can now draw useful diagrams from prompts, code, schemas and do
 | [PlantUML](https://github.com/plantuml/plantuml) | Text-based UML and architecture diagrams with many diagram types. |
 | [Graphviz](https://graphviz.org/) | Graph layout engine for DOT diagrams and generated graph images. |
 | [Kroki](https://github.com/yuzutech/kroki) | One API that renders many diagram languages to SVG, PNG or PDF. |
-| [Blueprint Chart](https://blueprintchart.com/) | Open plain-text chart format an AI can write and any browser can render, with an MCP server
+| [Blueprint Chart](https://blueprintchart.com/) | Open plain-text chart format an AI can write and any browser can render, with an MCP server. |
 
 ## Canvas and AI Diagram Apps
 
